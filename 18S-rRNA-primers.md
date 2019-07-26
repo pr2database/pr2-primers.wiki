@@ -21,7 +21,7 @@ Columns are as follows
 | doi              | link to original paper                                                                |
 
 Please report errors or primers not listed here in the [Issues page of
-the PR2 database](https://github.com/vaulot/pr2_database/issues).
+the PR2 primers database](https://github.com/pr2database/pr2-primers/issues).
 
 #### Contributors
 

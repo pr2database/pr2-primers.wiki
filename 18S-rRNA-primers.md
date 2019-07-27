@@ -26,9 +26,10 @@ database](https://github.com/pr2database/pr2-primers/issues).
 
 #### Contributors
 
-Stefan Geisen: <S.Geisen@nioo.knaw.nl>  
-Fréderic Mahé: <frederic.mahe@cirad.fr>  
-Daniel Vaulot: <vaulot@gmail.com>
+  - Stefan Geisen: <S.Geisen@nioo.knaw.nl>  
+  - Fréderic Mahé: <frederic.mahe@cirad.fr>  
+  - Daniel Vaulot: <vaulot@gmail.com>
+  - Enrique Lara: <enrique.lara@rjb.csic.es>
 
 | primer\_id | name                | synonyms          | sequence                    | sequence revcomp            | direction | start |  end | specificity                     | reference                                                                   | doi                                                |
 | ---------: | :------------------ | :---------------- | :-------------------------- | :-------------------------- | :-------- | ----: | ---: | :------------------------------ | :-------------------------------------------------------------------------- | :------------------------------------------------- |

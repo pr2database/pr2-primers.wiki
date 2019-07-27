@@ -32,9 +32,10 @@ database](https://github.com/pr2database/pr2-primers/issues).
 
 #### Contributors
 
-Stefan Geisen: <S.Geisen@nioo.knaw.nl>  
-Fréderic Mahé: <frederic.mahe@cirad.fr>  
-Daniel Vaulot: <vaulot@gmail.com>
+  - Stefan Geisen: <S.Geisen@nioo.knaw.nl>  
+  - Fréderic Mahé: <frederic.mahe@cirad.fr>  
+  - Daniel Vaulot: <vaulot@gmail.com>
+  - Enrique Lara: <enrique.lara@rjb.csic.es>
 
 | gene\_region | specificity | primer\_set\_name  | fwd\_name           | fwd\_seq               | fwd\_start | fwd\_end | rev\_name           | rev\_seq                    | rev\_start | rev\_end | length | reference                            | doi                                                |
 | :----------- | :---------- | :----------------- | :------------------ | :--------------------- | ---------: | -------: | :------------------ | :-------------------------- | ---------: | -------: | -----: | :----------------------------------- | :------------------------------------------------- |

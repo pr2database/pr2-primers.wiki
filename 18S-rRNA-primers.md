@@ -13,6 +13,7 @@ Columns are as follows
 
 | column           | definition                                                                            |
 | :--------------- | :------------------------------------------------------------------------------------ |
+| primer\_id       | primer id in pr2-primers database                                                     |
 | name             | original name of the primer                                                           |
 | synonyms         | synonyms found in the litterature                                                     |
 | sequence         |                                                                                       |

@@ -5,6 +5,10 @@ cerevisiae](http://apollo.chemistry.gatech.edu/RibosomeGallery/S%20cerevisiae/SS
 ([FU970071](https://www.ncbi.nlm.nih.gov/nuccore/FU970071), 1799
 nucleotides, first nucleotide marked as 1) .
 
+**Trick**: If you are using Chrome, use this
+[extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)
+to view the full width of the table.
+
 Columns are as follows
 
 | column           | definition                                                                            |

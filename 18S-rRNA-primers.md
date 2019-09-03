@@ -13,8 +13,8 @@ Columns are as follows
 | :--------------- | :------------------------------------------------------------------------------------ |
 | primer\_id       | primer id in pr2-primers database                                                     |
 | name             | original name of the primer                                                           |
-| synonyms         | synonyms found in the litterature                                                     |
-| sequence         |                                                                                       |
+| synonyms         | synonyms found in the literature                                                      |
+| sequence         | (using [IUPAC](https://en.wikipedia.org/wiki/International_Union_of_Pure_and_Applied_Chemistry#Amino_acid_and_nucleotide_base_codes)'s nucleic acid code)|
 | sequence revcomp | reverse complement of the sequence                                                    |
 | direction        | forward (fwd) or reverse (rev)                                                        |
 | start            | start of primer relative to [FU970071](https://www.ncbi.nlm.nih.gov/nuccore/FU970071) |
